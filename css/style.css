@@ -1,0 +1,17 @@
+body {background-color: rgb(48, 45, 82);}
+
+p, ul, a {color: rgb(243, 243, 243);}
+
+.cor-titulo1 {color: #51743c;}
+
+h1, h2, p, ul, li, a {font-family: Arial, Helvetica, sans-serif;}
+
+img { width: 20%; }
+
+h1 { font-size: 2.5em; }
+
+h2 { font-size: 2em; }
+
+p { font-size: 1.6em; }
+
+ul { font-size: 1.4em; }
